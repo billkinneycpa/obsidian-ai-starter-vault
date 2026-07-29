@@ -1,0 +1,6 @@
+# Obsidian per-user state — each person's local config, never shared
+.obsidian/
+
+# OS noise
+.DS_Store
+Thumbs.db
